@@ -1,4 +1,4 @@
-# Agentic AI RAG Chatbot
+# RAG‑based AI Chatbot
 
 A Retrieval-Augmented Generation (RAG) chatbot that answers questions strictly based on the **Agentic AI eBook** using an entirely open-source, CPU-only stack.  
 The system is designed to demonstrate production-style RAG architecture suitable for AI Engineer interview assignments.
@@ -54,8 +54,8 @@ The system is designed to demonstrate production-style RAG architecture suitable
 
 ### 1. Clone the Repository
 ```bash
-git clone <repository-url>
-cd rag-agentic-ai-chatbot
+git clone https://github.com/syedsami1/Agentic-AI-RAG-chatbot.git
+cd Agentic-AI-RAG-chatbot
 ````
 
 ### 2. Create Virtual Environment
