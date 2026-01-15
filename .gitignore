@@ -1,0 +1,17 @@
+
+
+```gitignore
+# Virtual environment
+venv/
+
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Chroma vector store
+data/chroma/
+
+# OS files
+.DS_Store
+Thumbs.db

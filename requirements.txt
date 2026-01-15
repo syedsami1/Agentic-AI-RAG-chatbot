@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+langchain
+langgraph
+chromadb
+sentence-transformers
+transformers
+torch
+pypdf
+requests
+python-dotenv
